@@ -1,0 +1,14 @@
+D:\New_Journey\MyFirstProject\bin\Debug\net10.0\MyFirstProject.exe
+D:\New_Journey\MyFirstProject\bin\Debug\net10.0\MyFirstProject.deps.json
+D:\New_Journey\MyFirstProject\bin\Debug\net10.0\MyFirstProject.runtimeconfig.json
+D:\New_Journey\MyFirstProject\bin\Debug\net10.0\MyFirstProject.dll
+D:\New_Journey\MyFirstProject\bin\Debug\net10.0\MyFirstProject.pdb
+D:\New_Journey\MyFirstProject\obj\Debug\net10.0\MyFirstProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\New_Journey\MyFirstProject\obj\Debug\net10.0\MyFirstProject.AssemblyInfoInputs.cache
+D:\New_Journey\MyFirstProject\obj\Debug\net10.0\MyFirstProject.AssemblyInfo.cs
+D:\New_Journey\MyFirstProject\obj\Debug\net10.0\MyFirstProject.csproj.CoreCompileInputs.cache
+D:\New_Journey\MyFirstProject\obj\Debug\net10.0\MyFirstProject.dll
+D:\New_Journey\MyFirstProject\obj\Debug\net10.0\refint\MyFirstProject.dll
+D:\New_Journey\MyFirstProject\obj\Debug\net10.0\MyFirstProject.pdb
+D:\New_Journey\MyFirstProject\obj\Debug\net10.0\MyFirstProject.genruntimeconfig.cache
+D:\New_Journey\MyFirstProject\obj\Debug\net10.0\ref\MyFirstProject.dll
